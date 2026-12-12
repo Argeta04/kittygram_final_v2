@@ -18,7 +18,6 @@ jobs:
         run: |
           pip install ruff
           pip install -r backend/requirements.txt
-      - name: Lint with ruff
         run: ruff check backend/
       - name: Run backend tests
         run: |
